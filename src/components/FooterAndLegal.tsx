@@ -95,10 +95,7 @@ export const FooterAndLegal: React.FC<FooterAndLegalProps> = ({
 
         <div className="reveal grid grid-cols-1 md:grid-cols-2 gap-8 py-8 border-b border-[#ECD0AA]/25">
           <div>
-            <p className="font-mono-tabular text-xs tracking-[0.18em] uppercase text-[#ECD0AA]/75">
-              DIVISION 01 · WEBSITES
-            </p>
-            <h3 className="font-display text-xl sm:text-2xl font-extrabold text-white mt-2">
+            <h3 className="font-display text-xl sm:text-2xl font-extrabold text-white">
               Websites &amp; Branding
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm font-mono-tabular text-[#ECD0AA]">
@@ -132,11 +129,8 @@ export const FooterAndLegal: React.FC<FooterAndLegalProps> = ({
           </div>
 
           <div>
-            <p className="font-mono-tabular text-xs tracking-[0.18em] uppercase text-[#ECD0AA]/75">
-              DIVISION 02 · AUTOMATION
-            </p>
-            <h3 className="font-display text-xl sm:text-2xl font-extrabold text-white mt-2">
-              Real Estate Automation
+            <h3 className="font-display text-xl sm:text-2xl font-extrabold text-white">
+              Automation
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm font-mono-tabular text-[#ECD0AA]">
               <li className="flex items-center gap-3">
