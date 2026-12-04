@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X } from 'lucide-react';
+import { Mail, MessageSquare, Phone, X } from 'lucide-react';
 
 interface FooterAndLegalProps {
   onNavigateSection: (sectionId: string) => void;
@@ -91,6 +91,82 @@ export const FooterAndLegal: React.FC<FooterAndLegalProps> = ({
               Contact
             </a>
           </nav>
+        </div>
+
+        <div className="reveal grid grid-cols-1 md:grid-cols-2 gap-8 py-8 border-b border-[#ECD0AA]/25">
+          <div>
+            <p className="font-mono-tabular text-xs tracking-[0.18em] uppercase text-[#ECD0AA]/75">
+              DIVISION 01 · WEBSITES
+            </p>
+            <h3 className="font-display text-xl sm:text-2xl font-extrabold text-white mt-2">
+              Websites &amp; Branding
+            </h3>
+            <ul className="mt-4 space-y-2.5 text-sm font-mono-tabular text-[#ECD0AA]">
+              <li className="flex items-center gap-3">
+                <Phone className="w-4 h-4 text-[#D48168] shrink-0" aria-hidden="true" />
+                <a href="tel:+919840264843" className="hover:text-white transition-colors">
+                  98402 64843
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <MessageSquare className="w-4 h-4 text-[#D48168] shrink-0" aria-hidden="true" />
+                <a
+                  href="https://wa.me/919840264843"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-[#EBD109] transition-colors"
+                >
+                  WhatsApp Website Desk
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail className="w-4 h-4 text-[#D48168] shrink-0" aria-hidden="true" />
+                <a
+                  href="mailto:naresh.kumar.g.2112@gmail.com"
+                  className="hover:text-white transition-colors break-all"
+                >
+                  naresh.kumar.g.2112@gmail.com
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <p className="font-mono-tabular text-xs tracking-[0.18em] uppercase text-[#ECD0AA]/75">
+              DIVISION 02 · AUTOMATION
+            </p>
+            <h3 className="font-display text-xl sm:text-2xl font-extrabold text-white mt-2">
+              Real Estate Automation
+            </h3>
+            <ul className="mt-4 space-y-2.5 text-sm font-mono-tabular text-[#ECD0AA]">
+              <li className="flex items-center gap-3">
+                <Phone className="w-4 h-4 text-[#D48168] shrink-0" aria-hidden="true" />
+                <a href="tel:+917200346975" className="hover:text-white transition-colors">
+                  72003 46975
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <MessageSquare className="w-4 h-4 text-[#D48168] shrink-0" aria-hidden="true" />
+                <a
+                  href="https://wa.me/917200346975"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-[#EBD109] transition-colors"
+                >
+                  WhatsApp Automation Desk
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail className="w-4 h-4 text-[#D48168] shrink-0" aria-hidden="true" />
+                <a
+                  href="mailto:ajaysuryawork@gmail.com"
+                  className="hover:text-white transition-colors break-all"
+                >
+                  ajaysuryawork@gmail.com
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
 
         <div className="pt-6 text-xs text-[#ECD0AA]/90 flex flex-wrap items-center gap-2">
